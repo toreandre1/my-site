@@ -21,8 +21,6 @@ https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_360p.m3u8?app=tv8bucuk_web
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_360p.m3u8
 #EXTINF:-1 type="stream" channelId="3983" tvg-logo="https://i.imgur.com/agn47sQ.png", 360 TV
 https://turkmedya-live.ercdn.net/tv360/tv360_360p.m3u8
-#EXTINF:-1 type="stream" channelId="1076" tvg-logo="https://i.imgur.com/C3m6w5S.png", Meltem TV
-https://vhxyrsly.rocketcdn.com/meltemtv/playlist_360.m3u8
 #EXTINF:-1 type="stream" channelId="1060" tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-spor-televizyon-kanali.0fcf904.png", TRT Spor
 https://tv-trtspor1.medya.trt.com.tr/master_360.m3u8
 #EXTINF:-1 type="stream" channelId="-1" tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-spor-yildiz-televizyon-kanali.588596f.png", TRT Spor Yildiz
